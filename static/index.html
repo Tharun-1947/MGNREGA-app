@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MGNREGA — My District</title>
+
+  <!-- Normalize CSS -->
+  <link 
+    rel="stylesheet" 
+    href="https://cdnjs.cloudflare.com/ajax/libs/normalize/8.0.1/normalize.min.css"
+  >
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 12px;
+      background: #f6f6f6;
+    }
+    h1 {
+      font-size: 20px;
+      margin-bottom: 12px;
+    }
+    .tile {
+      background: #fff;
+      padding: 14px;
+      border-radius: 10px;
+      margin: 8px 0;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .big {
+      font-size: 22px;
+      font-weight: 700;
+      margin-top: 4px;
+    }
+    button {
+      font-size: 16px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      border: none;
+      background-color: #007bff;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    select {
+      font-size: 16px;
+      padding: 8px;
+      margin-left: 8px;
+      border-radius: 6px;
+      border: 1px solid #ccc;
+    }
+    #lastUpdated {
+      color: #555;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>MGNREGA — My District</h1>
+
+  <div class="tile">
+    <button id="locBtn">Detect my location</button>
+    <select id="districtSelect"></select>
+    <button id="loadBtn">Load</button>
+  </div>
+
+  <div id="lastUpdated"></div>
+  <div id="metrics"></div>
+
+  <!-- Link to your JS file -->
+  <script src="/static/app.js"></script>
+</body>
+</html>

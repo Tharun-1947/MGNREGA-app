@@ -1,0 +1,12 @@
+[Unit]
+Description=MGNREGA FastAPI
+After=network.target
+[Service]
+User=ubuntu
+WorkingDirectory=/home/ubuntu/mgnrega-project
+Environment=DATABASE_URL=mysql+pymysql://mgnrega:password@localhost/mgnrega
+ExecStart=/home/ubuntu/mgnrega-project/venv/bin/uvicorn app.main:app --host
+0.0.0.0 --port 8000 --workers 4
+Restart=always
+[Install]
+WantedBy=multi-user.target
